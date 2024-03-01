@@ -1,4 +1,6 @@
-**Welcome!** Join me on a learning journey in **Power BI** and **PostgreSQL**, to create an industry-standard, interactive and comprehensive report.  We will be working on an online retail dataset (120,000 records) from an anonymised multinational retail company. We will also and extracting valuable insights to inform business decisions.
+**Welcome to the wiki!** 
+
+Join me on a learning journey in **Power BI** and **PostgreSQL**, to create an industry-standard, interactive and comprehensive report.  We will be working on an online retail dataset (120,000 records) from an anonymised multinational retail company. We will also and extracting valuable insights to inform business decisions.
  
 📌  **The first part of the project focuses on data extraction, cleaning and modelling.** We will perform **ETL** on the data: 1) extract data (E) from four different cloud and local sources; 2) transform (T) the data in Power Query, and 3) load the data back to Power BI. Finally, we will create our STAR-based data model, including a dates table and relevant hierarchies.
 
