@@ -10,7 +10,8 @@ As there were many tables in the dataset, I decided to automate the column list 
 
 ## Querying the Database
 
-All queries and answers are stored in SQL-queries/client-queries folder, in this repository.
+All queries and answers are stored in `SQL-queries` folder: [Check out the SQL file containing all queries in the project](https://github.com/selvatica-36/PowerBI-ecommerce-report/blob/main/SQL-queries/all-queries-azure.session.sql).
+
 The questions we have answered here are:
  - ***Question 1***: How many staff are there in all of the UK stores? 
 
