@@ -23,6 +23,8 @@ The questions we have answered here are:
 
  - ***Question 5***: Which product category generated the most profit for the "Wiltshire, UK" region in 2021?
 
+ - ***Question 6***: Which are the top 10 products with most loyal customers (repeated sales)?
+
 As an example, the query for question 5 is:
 ```
 SELECT 
